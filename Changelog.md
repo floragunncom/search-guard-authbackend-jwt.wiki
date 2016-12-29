@@ -1,1 +1,10 @@
 # Changelog
+
+## Version 3 (29 DEC 16)
+* added additional null and type checks, added testcases https://github.com/floragunncom/search-guard-authbackend-jwt/pull/2
+
+## Version 2 (22 SEP 16)
+* Support for ES 5
+
+## Version 1.1 (20 JUN 16)
+* First release
