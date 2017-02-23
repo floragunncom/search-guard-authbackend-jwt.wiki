@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 4 (23 FEB 17)
+* Fix logelevel https://github.com/floragunncom/search-guard-authbackend-jwt/issues/3
+
 ## Version 3 (29 DEC 16)
 * added additional null and type checks, added testcases https://github.com/floragunncom/search-guard-authbackend-jwt/pull/2
 
