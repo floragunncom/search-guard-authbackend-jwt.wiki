@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 5 (02 JUL 17)
+* Fix 'JWT header ignores when url_param is set' https://github.com/floragunncom/search-guard-authbackend-jwt/issues/4
+* Add RSA and ECDSA support
+
 ## Version 4 (23 FEB 17)
 * Fix logelevel https://github.com/floragunncom/search-guard-authbackend-jwt/issues/3
 
