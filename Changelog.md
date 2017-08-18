@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 6 (18 AUG 17)
+* [JWT Plugin does not extract roles correctly #5](https://github.com/floragunncom/search-guard-authbackend-jwt/issues/5)
+
 ## Version 5 (02 JUL 17)
 * Fix 'JWT header ignores when url_param is set' https://github.com/floragunncom/search-guard-authbackend-jwt/issues/4
 * Add RSA and ECDSA support
