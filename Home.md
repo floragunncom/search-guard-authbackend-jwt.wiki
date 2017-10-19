@@ -6,6 +6,9 @@
 
 * [Download for Search Guard 2 and Elasticsearch 2.3.x](http://oss.sonatype.org/service/local/artifact/maven/content?c=jar-with-dependencies&r=releases&g=com.floragunn&a=dlic-search-guard-auth-http-jwt&v=2.3-4)
 
+All versions:
+[Maven central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.floragunn%22%20AND%20a%3A%22dlic-search-guard-auth-http-jwt%22)
+
 ## Installation
 * Copy the .jar file into the ``plugins/search-guard-5/`` or ``plugins/search-guard-2/`` on all nodes
 * Restart all nodes
